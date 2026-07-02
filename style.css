@@ -1,0 +1,689 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+nav{
+    background-color: rgba(0, 0, 0, 0.1);
+    display: flex;/* it converts blocks element to inline elements of a parents*/
+    justify-content: space-between;/* it helps us horizental align items, It provide the space between the nav tag*/
+    align-items: center;/*its use in vertically align.  All the element inside the nav tag comes vertically centered */
+    padding: 1rem;
+    position: fixed;
+    width: 100%;
+}
+
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 2rem; /* 1rem=16px*/
+    
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
+
+
+
+
+
+.img{
+    height: 200px;
+    width: 200px;
+}
+
+
+/* header desige */
+.header-home{
+    background: url(./assets/images/download.svg) no-repeat center/cover;
+    height: 100vh;
+    color:white;
+    text-align: center;
+    align-content: center;
+}
+
+/* 1 rem= 16 px */
+
+h1{
+    font-size: 4.5rem;  
+    margin-bottom: 1rem;
+    font-family: 'nicotineregular';
+}
+
+.store-icon{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+#ios-store{
+    height: 3.5rem;
+}
+
+
+/* main-section */
+/* feature section code */
+.features{
+    text-align: center;
+    min-height: 100vh;
+    align-content: center;
+    padding: 0 2rem; /* padding : topbottom leftright */
+    h1{
+        font-size: 4.5rem;
+        margin-bottom: 4rem;
+    }
+}
+.inner-features{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 3rem;
+    text-align: center;
+}
+
+/* BANNER1 */
+.banner1,.banner2{
+    height: 100vh;
+    text-align: center;
+    align-content: center;
+    h1{
+        font-size: 4.5rem;
+        color: white;
+    }
+}
+
+/* pixcel size not depend on screen, it not reduce according to screen. so always go for rem unit it depend on screen size it change its size according to screen. */
+
+.banner1{
+    background: url(./assets/img/banner2.jpeg) no-repeat center/cover;
+    
+    
+}
+
+.banner2{
+    background: url(./assets/img/banner1.jpeg) no-repeat center/cover;
+    padding: 0 2rem;
+    h1{
+
+        margin-bottom: 4rem;
+    }
+    button{
+        background-color: transparent;
+        color: white;
+        border: 2px solid white;
+        padding: 1rem 2rem;
+        border-radius: 15px;
+    }
+}
+
+/* Footer Home */
+
+.footer-home{
+    max-height: 100vh;
+    align-content: center;
+    h1{
+        padding-top: 2rem;
+        text-align: center;
+        font-size: 3rem;
+        margin-bottom: 3rem;
+    }
+
+    .footer-main{
+        display: grid;
+        grid-template-columns: 1fr 1fr 2fr;
+        gap: 3rem;
+        justify-content: center;
+        padding: 0 3rem;
+        line-height: 2rem;
+    }
+    a{
+        color: black;
+    }
+    .social-icons ul{
+        display: flex ;
+        list-style: none;
+        gap: 2rem;
+    }
+    h3{
+        margin-bottom: 2rem;
+    }
+
+    .send-mail input{
+        padding: 1.5rem 2rem;
+        width: 100%;
+        border-radius: 30px;
+        border: 1px solid gray;
+    }
+    .send-mail img{
+        margin-top: 6px;
+        height: 3.4rem;
+        position: absolute;
+        right: 10px;
+    }
+    .send-mail{
+        position: relative;
+        width: 70%;
+        padding: 1rem;
+    }
+    .footer-logos{
+        text-align: center;
+        margin: 1rem 0;
+
+
+    }
+    .footer-end{
+        text-align: center;
+        font-size: 13px;
+        color: white;
+        padding: 1rem;
+        margin-bottom: 0;
+        background: linear-gradient(to right ,violet,hotpink);
+    }
+
+}
+
+
+/* Home Page Mobile Responsive Code */
+/* mobile screen size flow in under 576px */
+@media(min-width :1px) and (max-width : 576px){
+    /* we write only changes here what we want responsive  */
+    .logo img{
+        height: 2rem;
+    }
+    nav{
+        flex-direction: column;
+        gap: 2rem;
+        .navlinks a{
+            font-size: 1.2rem;
+        }
+    }
+    .features{
+        padding: 1rem 0;
+    }
+    .inner-features{
+        flex-direction: column;
+    }
+    .footer-home{
+    .footer-main{
+        grid-template-columns: 1fr;
+        h3{
+            font-size: 2rem;
+
+        }
+        .send-mail{
+            width: 100%;
+        }
+    }
+}
+
+}
+
+/* about page */
+/* about header */
+
+.header-about {
+     background: url(./assets/img/about/glass.jpeg) no-repeat center/cover;
+     color: white;
+     text-align: left;
+     align-content: center;
+     h1{
+        text-transform: uppercase;
+     }
+}
+.heading-left{
+    width: 50%;
+    margin: 10rem 6rem;
+}
+
+/* about-main */
+/* section */
+
+
+main .container{
+    display: grid;
+    grid-template-columns: repeat(2 ,50%);
+    row-gap: 5rem;
+    justify-items: center;
+    column-gap: 1em;
+    margin: 4rem 4rem;
+}
+
+.main-img img{
+    width: 80%;
+      /* display: grid;
+    justify-items: center; */
+    position: relative;
+    left: 50px;
+    top: 50px;
+}
+
+.main-text{
+    align-content: center;
+    padding : 10px 50px;
+    p{
+        font-size: 1.5rem;
+    }
+}
+
+/* footer */
+/* footer-container */
+.about-footer{
+    /* max-height: 100vh; */
+    /* align-content: center; */
+    
+
+.footer-container{
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: space-around;
+    padding: 2rem 10rem;
+
+    a{
+        color: black;
+    }
+    .social-icons ul{
+        display: flex ;
+        list-style: none;
+        gap: 2rem;
+    }
+    .location{
+        width: 50%;
+        h2{
+            font-size: 4.5rem;
+            margin-bottom: 2rem;
+        }
+        p{
+            padding: 1rem 0;
+            font-size: 2rem;
+        }
+        span{
+            font-size: 2rem;
+            font-weight: bold;
+        }
+        .location-area{
+           
+            margin-right: 2rem;
+        }
+    }
+    .follows-us{
+        width: 50%;
+        h2{
+            font-size: 4.5rem;
+             margin-bottom: 2rem;
+        }
+    }
+}
+.footer-end{
+       text-align: center;
+       font-size: 13px;
+       color: white;
+       padding: 1rem;
+       margin-bottom: 0;
+       background: linear-gradient(to right ,violet,hotpink);
+   }
+}
+
+
+@media(min-width :1px) and (max-width : 576px){
+    /* we write only changes here what we want responsive  */
+    .header-about h1{
+        font-size: medium;
+    }
+    main .container{
+        display: flex;
+        flex-direction: column;
+    }
+    .about-footer .footer-container{
+       flex-direction: column;
+       position: relative;
+       left: 0;
+       
+    }
+
+
+}
+
+/* Menu Page */
+/* Menu header */
+.menu-header{
+    background: url("./assets/img/menu/menu.jpeg") no-repeat center/cover;
+    color: white;
+
+}
+.menu{
+   display: grid;
+   grid-template-columns: 500px 500px 500px;
+   column-gap: 2rem;
+
+
+}
+.m{
+    margin-left: 350px;
+    
+}
+.menu-img{
+    margin-top: 100px;
+    height: 500px;
+    width: 500px;
+}
+
+.add-icon{
+    position: relative;
+    left: 3rem;
+    margin-top: 1rem;
+}
+.footer-end{
+        text-align: center;
+        font-size: 13px;
+        color: white;
+        padding: 1rem;
+        margin-bottom: 0;
+        background: linear-gradient(to right ,violet,hotpink);
+    }
+.drink{
+    position: relative;
+    bottom: 30px;
+    .add-icon{
+        left: 1.5rem;
+    }
+}
+.wraps .add-icon{
+    left: 1rem;
+}
+.wraps h2{
+margin-top: 25px;
+margin-left: -15px;
+}
+
+.desert{
+    margin-top: 120px;
+    .add-icon{
+        left: 2rem;
+    }
+}
+.desert h2{
+    margin-top: 30px;
+}
+.fries h2{
+    margin-left: -17px;
+}
+.burger h2{
+    margin-left: 20px;
+}
+/*francise section css*/
+.franchise-header{
+    background: url(./assets/img/frna/video.jpeg) no-repeat ;
+    width: 100%;
+    height: 100vh;
+}
+.franchise-main{
+    width:100%;
+    text-align: center;
+    position: absolute;
+    top: 300px;
+}
+.abtn{
+    color: white;
+    background-color: rgb(255, 117, 140);
+    height: 3rem;
+    width: 8rem;
+    border-radius: 3rem;
+} 
+.video-header {
+    position: relative;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.bg-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;   /* pura screen cover karega */
+    z-index: -1;         /* content ke peeche chala jayega */
+}
+
+.header-content {
+    position: relative;
+    z-index: 1;
+    color: white;
+    text-align: center;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+@media(min-width :1px) and (max-width : 576px){
+    /* we write only changes here what we want responsive  */
+   
+
+}
+
+
+/* menu-main */
+/* mission-vision */
+
+.franchise-container{
+.franchise-menu{
+    width: 100%;
+    text-align: center;
+    align-content: center;
+    .mis-and-vision{
+        border-top: 5px solid purple;
+        text-align: center;
+        padding: 2rem 2rem;
+        h2{
+            font-size: 4.5rem;
+            margin-bottom: 2rem;
+        }
+        p{
+            font-size: 1.5rem;
+            color:rgb(68, 68, 68) ;
+            text-align: center;
+            align-content: center;
+        }
+
+    }
+    .key-benefite{
+        width: 80%;
+        position: relative;
+        left: 10rem;
+        border-top: 1rem solid purple;
+        display: flex;
+        align-items: center;
+        justify-content: space-evenly;
+    }
+    .key-benefite .key{
+        margin-top: 1.5rem;
+        h3{
+            padding: 1rem 1em;
+            font-size: 1.5rem;
+            color: rgb(68, 68, 68);
+        }
+        p{
+            margin: 2rem 2rem;
+            color: rgb(68, 68, 68);
+        }
+
+    }
+    .apply-here{
+        border-top: 1rem solid purple;
+        width: 100%;
+        h2{
+            text-align: center;
+            font-size: 4.5rem;
+            margin-bottom: 1.5rem;
+        }
+        h3{
+            color: rgb(68, 68, 68) ;
+        }
+        .apply-container{
+            display: flex;
+            justify-content: space-between;
+
+            .apply-img{
+                width: 50%;
+                img{
+                    width: 100%;
+                    
+                }
+            }
+            .applyform{
+                width:50% ;
+                padding: 2rem 2rem;
+                background-color: rgb(129, 129, 129);
+                border-radius: 2rem;
+                input{
+                    width: 80%;
+                    padding: 1.5rem 2rem;
+                    margin: 1rem 1rem;
+                    border-radius: 2rem;
+                }
+                .check-box{
+                    padding: 0 0;
+                    margin: 0 0;
+                }
+                button{
+                    background-color: rgb(238, 40, 73);
+                    border-radius: 2rem;
+                    width: 15rem;
+                    color: white;
+                    padding: 1rem 2rem;
+                }
+            }
+        }
+    }
+    .queries{
+        border-top: 1rem solid purple;
+        .query-item{
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+            .item img{
+                width: 2rem;
+            }
+            .item a{
+                color: black;
+                font-size: 2rem;
+            }
+        }
+
+    }
+}
+
+footer{
+    .footer-end{
+        text-align: center;
+        font-size: 13px;
+        color: white;
+        padding: 1rem;
+        margin-bottom: 0;
+        background: linear-gradient(to right ,violet,hotpink);
+    }
+}
+@media(min-width :1px) and (max-width : 576px){
+    /* we write only changes here what we want responsive  */
+   .franchise-header{
+      background: url(./assets/img/frna/video.jpeg) no-repeat cover/center;
+      width: 100vw;
+        height: 100vh;
+        .franchise-main {
+            h1{
+            font-size: 1.5rem;
+            }
+            .abtn{
+                margin: 1rem;
+            }
+            .wbtn{
+                border: none;
+
+            }
+        }
+   }
+   .franchise-menu{
+        width: 100%;
+        .mis-and-vision{
+            h2{
+                font-size: 1.5rem;
+            }
+            p{
+                font-size: 1rem;
+            }
+        }
+        .key-benefite{
+        position: relative;
+        left: 0;
+        width: 100%;
+        display: grid;
+        grid-template-columns: 200px 200px;
+        .key{
+            width:100% ;
+            img{
+                width: 3rem;
+            }
+            h3{
+                font-size: 1rem;
+            }
+            p{
+                margin: 0.5rem;
+            }
+        }
+   }
+   
+     .apply-here{
+        width: 100vw;
+        h2{
+            margin-top: 2rem;
+            font-size: 1.5rem;
+        }
+        h3{
+            font-size: 1rem;
+        }
+        .apply-container{
+            flex-direction: column-reverse;
+            .applyform{
+                margin-top: 2%;
+                width: 100vw;
+                padding: 1rem 0%; 
+
+                form{
+                   width: 100vw;
+                }
+            }
+            .apply-img{
+                padding: 2rem;
+                width: 100vw;
+            }
+            .queries{
+                width: 100vw;
+               
+            }
+        }
+   }
+   .queries{
+     width: 100vw;
+     h1{
+        font-size: 2rem;
+     }
+     .query-item{
+        flex-direction: column;
+        margin: 2rem;
+        /* .item{
+            position: relative;
+            left: 0%;
+        } */
+     }
+   }
+   }
+   
+
+}
+
+}
